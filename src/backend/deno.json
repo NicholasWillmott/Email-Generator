@@ -1,0 +1,15 @@
+{
+  "nodeModulesDir": "auto",
+  "compilerOptions": {
+    "lib": ["deno.ns", "deno.window"]
+  },
+  "imports": {
+    "hono": "npm:hono@^4.11.3",
+    "@std/dotenv": "jsr:@std/dotenv@^0.225.6",
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@^0.32.1"
+  },
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-env server.ts",
+    "dev": "deno run --watch --allow-net --allow-read --allow-env --unstable-worker-options server.ts"
+  }
+}
